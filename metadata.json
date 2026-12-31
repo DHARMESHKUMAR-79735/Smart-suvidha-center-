@@ -1,0 +1,6 @@
+{
+  "name": "Smart Suvidha Center",
+  "description": "Fast, secure & hassle-free digital, government, Punjab E-District, and online form services in Amritsar, Punjab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

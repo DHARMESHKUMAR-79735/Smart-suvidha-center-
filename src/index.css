@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-sans: "DM Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+  --color-rose-brand: #db2777;
+  --color-berry-brand: #be185d;
+  --color-blush-soft: #fdf2f8;
+  --color-blush-tint: #fce7f3;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #0f172a;
+    background-color: #ffffff;
+    scroll-padding-top: 84px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.hero-glow {
+  background-color: #ffffff;
+  background-image:
+    radial-gradient(60% 55% at 82% 18%, rgba(252, 231, 243, 0.92) 0%, rgba(253, 242, 248, 0.45) 45%, rgba(255, 255, 255, 0) 78%),
+    radial-gradient(45% 45% at 14% 25%, rgba(244, 114, 182, 0.14) 0%, rgba(253, 242, 248, 0.32) 48%, rgba(255, 255, 255, 0) 76%),
+    linear-gradient(180deg, #fffafd 0%, #ffffff 100%);
+}
+
+.glass-pink-card {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(219, 39, 119, 0.14);
+  box-shadow:
+    0 12px 32px -16px rgba(190, 24, 93, 0.12),
+    0 2px 8px -2px rgba(15, 23, 42, 0.04);
+}
+
+.glass-pink-card:hover {
+  border-color: rgba(219, 39, 119, 0.32);
+  box-shadow:
+    0 18px 36px -18px rgba(190, 24, 93, 0.18),
+    0 4px 12px -4px rgba(15, 23, 42, 0.06);
+}
+
+@keyframes whatsapp-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  70% {
+    transform: scale(1.38);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.38);
+    opacity: 0;
+  }
+}
+
+.whatsapp-pulse-ring {
+  animation: whatsapp-pulse 2.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-pulse-ring {
+    animation: none;
+    opacity: 0;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
